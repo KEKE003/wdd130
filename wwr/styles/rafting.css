@@ -199,6 +199,149 @@ nav a.active {
     padding: 0.5rem;
 }
 
+/* Contact Us Page */
+.company-info-section {
+    margin: 40px auto;
+    padding: 20px;
+    max-width: 1000px;
+}
+
+.info-grid {
+    text-align: center;
+}
+
+.company-info-section h1 {
+    text-align: center;
+    color: #4a4e51;
+}
+
+.address-card {
+    text-align: center;
+    color: #4a4e51;
+}
+
+.map-container {
+    float: left;
+    width: 60%;
+    object-fit: cover;
+}
+
+.map-container iframe {
+    display: block;
+}
+
+.employee-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.employee-section h2 {
+    text-align: center;
+    color: #1e2021;
+    background-color: white;
+}
+
+.employee-container figure {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 5px lightskyblue;
+}
+
+.employee-container img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 3px;
+    display: block;
+}
+
+.employee-container figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #1e2021;
+}
+
+.contact-form-section {
+    display: contents;
+    float: right;
+    max-width: 600px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    border-radius: 8px;
+}
+
+.form-item {
+    color: #7f5e41;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-item label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #141513;
+}
+
+.form-item input[type="text"],
+.form-item input[type="email"],
+.form-item textarea {
+    padding: 10px;
+    border: 1px solid #7f5e41;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+fieldset.form-item {
+    border: 1px solid #100f0e;
+    border-radius: 4px;
+    padding: 15px;
+}
+
+fieldset.form-item legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #100f0e;
+}
+
+fieldset.form-item label {
+    display: block;
+    font-weight: normal;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.contact-form button[type="submit"] {
+    background-color: var(--accent2-color);
+    color: #eef6c4;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button[type="submit"]:hover {
+    background-color: #7f5e41;
+}
+
 footer {
     display: flex;
     justify-content: space-between;
