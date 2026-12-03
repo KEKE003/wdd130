@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Contact Us | Cascade Crusaders</title>
+    <title>Contact Cascade Crusaders | Whitewater Rafting</title>
     <meta name="description"
-      content="Get in touch with Cascade Crusaders. Want to book your next trip? Contact us !">
+      content="Contact Cascade Crusaders with questions about whitewater rafting trips, reservations, or our services. Find our contact details and send us a message.">
     <meta name="author" content="Kekeletso Nhlapo">
 
     <link rel="stylesheet" href="styles/rafting.css">
@@ -15,7 +15,7 @@
 <body>
     <header>
         <div class="logo">
-            <img src="images/logo.png" alt="Rafting Company Logo">
+            <img src="images/raftinglogo.png" alt="Rafting Company Logo">
         </div>
         <nav>
             <a href="index.html">Home</a>
@@ -26,19 +26,21 @@
     </header>
     <main>
         <section class="company-info-section">
-            <h1>Cascade Crusaders</h1>
+            <h1>Contact Us</h1>
+            <p class="contact-intro">We would love to hear from you. Contact our team with any questions about trips, reservations, or our services.</p>
             <div class="info-grid">
                 <div class="address-card">
-                    <p>📍531 Sias Oosthuizen Street</p>
+                    <h2>Cascade Crusaders</h2>
+                    <p>531 Sias Oosthuizen Street</p>
                     <p>Clarens, Free State</p>
-                    <p>📞Phone: (+27)71 758 1778</p>
-                    <p>✉️Email: clarensxtreme.co.za
-                    </p>
+                    <p>Phone: <a href="tel:+27717581778">(+27) 71 758 1778</a></p>
+                    <p>Email: <a href="mailto:info@clarensxtreme.co.za">info@clarensxtreme.co.za</a></p>
                 </div>
                 <div class="map-container">
                     <iframe
                       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.915422094607!2d28.42372017534247!3d-28.51219227573063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e8d596e41b85bf5%3A0x55ac83f372c3e29f!2s531%20Sias%20Oosthuizen%20St%2C%20Clarens%2C%209707!5e0!3m2!1sen!2sza!4v1780934948899!5m2!1sen!2sza"
-                      width="400" height="400" allowfullscreen="" loading="lazy"
+                      title="Map showing Cascade Crusaders in Clarens"
+                      allowfullscreen loading="lazy"
                       referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </div>
@@ -54,24 +56,20 @@
                 </div>
                 <fieldset class="form-item">
                     <legend>Purpose of Message:</legend>
-                    <label><input type="radio" id="purpose" name="purpose" value="general"
-                          checked>General
-                        Inquiry</label>
-                    <label><input type="radio" id="reservation" name="purpose"
-                          value="reservation">Reservation
-                        Question</label>
-                    <label><input type="radio" id="suggestion" name="purpose"
-                          value="suggestion">Website
-                        Suggestion</label>
+                    <label><input type="radio" id="purpose" name="purpose" value="general" checked>
+                        General Inquiry</label>
+                    <label><input type="radio" id="reservation" name="purpose" value="reservation">
+                        Reservation Question</label>
+                    <label><input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        Website Suggestion</label>
                 </fieldset>
                 <div class="form-item">
                     <label for="usermessage">Your Message:</label>
                     <textarea id="usermessage" name="usermessage" rows="5" required></textarea>
                 </div>
                 <div class="checkbox-item">
-                    <label><input type="checkbox" id="subscribe" name="subscribe" value="yes">Please
-                        subscribe me
-                        to the monthly newsletter</label>
+                    <label><input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                        Please subscribe me to the monthly newsletter</label>
                 </div>
                 <button type="submit" class="submit-btn">Submit Message</button>
             </form>
@@ -80,15 +78,15 @@
             <h2>We Are Here To Serve You</h2>
             <div class="employee-container">
                 <figure>
-                    <img src="images/doe.webp" alt="General Manager">
+                    <img src="images/doe.webp" alt="Johnathan Downey, General Manager">
                     <figcaption><strong>Johnathan Downey</strong>- General Manager</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/norajones.png" alt="Rafting Guide">
+                    <img src="images/norajones.png" alt="Nora Jones, Lead Rafting Guide">
                     <figcaption><strong>Nora Jones</strong>- Lead Rafting Guide</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/emilysmith.webp" alt="Office Worker">
+                    <img src="images/emilysmith.webp" alt="Emily Smith, Booking Coordinator">
                     <figcaption><strong>Emily Smith</strong>- Booking Coordinator</figcaption>
                 </figure>
             </div>
@@ -108,6 +106,15 @@
             </a>
         </nav>
     </footer>
+    <script>
+        const contactForm = document.querySelector(".contact-form");
+        const confirmationMessage = document.querySelector("#form-confirmation");
+
+        contactForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            confirmationMessage.hidden = false;
+        });
+    </script>
 </body>
 
 </html>
